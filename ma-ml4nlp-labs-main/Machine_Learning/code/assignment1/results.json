@@ -1,0 +1,2081 @@
+[
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word"
+        ],
+        "F1 Macro Score": 0.8660401315898986,
+        "Removed Features": [
+            "is_Loc",
+            "is_Org",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per"
+        ],
+        "F1 Macro Score": 0.830191102818676,
+        "Removed Features": [
+            "is_Loc",
+            "is_Org",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8344279480254216,
+        "Removed Features": [
+            "is_Loc",
+            "is_Per",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8341986380968194,
+        "Removed Features": [
+            "is_Org",
+            "is_Per",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per"
+        ],
+        "F1 Macro Score": 0.8040956039351361,
+        "Removed Features": [
+            "is_Loc",
+            "prev_word",
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.804337470876719,
+        "Removed Features": [
+            "is_Loc",
+            "prev_word",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.802339356915545,
+        "Removed Features": [
+            "prev_word",
+            "is_Org",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.7599007017492144,
+        "Removed Features": [
+            "is_Loc",
+            "prev_word",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7584522925017751,
+        "Removed Features": [
+            "prev_word",
+            "is_Org",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7591735470638334,
+        "Removed Features": [
+            "prev_word",
+            "is_Per",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per"
+        ],
+        "F1 Macro Score": 0.8669167193560884,
+        "Removed Features": [
+            "pos",
+            "is_Org",
+            "is_Loc"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8639285052424132,
+        "Removed Features": [
+            "pos",
+            "is_Loc",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8639613148477872,
+        "Removed Features": [
+            "pos",
+            "is_Org",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8326941190734258,
+        "Removed Features": [
+            "pos",
+            "is_Loc",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8307219520871254,
+        "Removed Features": [
+            "pos",
+            "is_Org",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8317430353463963,
+        "Removed Features": [
+            "pos",
+            "is_Per",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8064405544646621,
+        "Removed Features": [
+            "pos",
+            "prev_word",
+            "is_Loc"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8068537855557292,
+        "Removed Features": [
+            "pos",
+            "prev_word",
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7995108729233089,
+        "Removed Features": [
+            "pos",
+            "prev_word",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7547562454927577,
+        "Removed Features": [
+            "pos",
+            "prev_word",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per"
+        ],
+        "F1 Macro Score": 0.8623979306903133,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Org",
+            "is_Loc"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8607127695358658,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Loc",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8583849647953623,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Org",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.830419751321097,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Loc",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8295612377929105,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Org",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8298736551923137,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Per",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8046671819335985,
+        "Removed Features": [
+            "is_capitalized",
+            "prev_word",
+            "is_Loc"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8039715343752716,
+        "Removed Features": [
+            "is_capitalized",
+            "prev_word",
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7991868567065474,
+        "Removed Features": [
+            "is_capitalized",
+            "prev_word",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.754844427059248,
+        "Removed Features": [
+            "is_capitalized",
+            "prev_word",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8503350952131281,
+        "Removed Features": [
+            "is_capitalized",
+            "pos",
+            "is_Loc"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8503915832658178,
+        "Removed Features": [
+            "is_capitalized",
+            "pos",
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8489879418271218,
+        "Removed Features": [
+            "is_capitalized",
+            "pos",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8199340472167219,
+        "Removed Features": [
+            "is_capitalized",
+            "pos",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7896621488276809,
+        "Removed Features": [
+            "is_capitalized",
+            "pos",
+            "prev_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per"
+        ],
+        "F1 Macro Score": 0.8680051548093184,
+        "Removed Features": [
+            "is_Loc",
+            "is_Org",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8647841353208953,
+        "Removed Features": [
+            "is_Loc",
+            "chunk_tag",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8656493777048948,
+        "Removed Features": [
+            "is_Org",
+            "chunk_tag",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8348580234318694,
+        "Removed Features": [
+            "is_Loc",
+            "chunk_tag",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8334729265035526,
+        "Removed Features": [
+            "is_Org",
+            "chunk_tag",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8340786793413384,
+        "Removed Features": [
+            "chunk_tag",
+            "is_Per",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.7884455425900586,
+        "Removed Features": [
+            "is_Loc",
+            "prev_word",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7884885735054512,
+        "Removed Features": [
+            "prev_word",
+            "is_Org",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7867383357541075,
+        "Removed Features": [
+            "prev_word",
+            "chunk_tag",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7267213922100464,
+        "Removed Features": [
+            "prev_word",
+            "chunk_tag",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8655068280770682,
+        "Removed Features": [
+            "pos",
+            "is_Loc",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8655103629964078,
+        "Removed Features": [
+            "pos",
+            "is_Org",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8633035668557967,
+        "Removed Features": [
+            "pos",
+            "chunk_tag",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8316445262236317,
+        "Removed Features": [
+            "pos",
+            "chunk_tag",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7837211970768314,
+        "Removed Features": [
+            "pos",
+            "prev_word",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8596784131536451,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Loc",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8591822169545409,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Org",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8581218729402332,
+        "Removed Features": [
+            "is_capitalized",
+            "chunk_tag",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8304994453018925,
+        "Removed Features": [
+            "is_capitalized",
+            "chunk_tag",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7844002273317534,
+        "Removed Features": [
+            "is_capitalized",
+            "prev_word",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8499061337041041,
+        "Removed Features": [
+            "is_capitalized",
+            "pos",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per"
+        ],
+        "F1 Macro Score": 0.7570486709839421,
+        "Removed Features": [
+            "is_Loc",
+            "is_Org",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.7615236327055572,
+        "Removed Features": [
+            "is_Loc",
+            "token",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7644636581747849,
+        "Removed Features": [
+            "is_Org",
+            "token",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.6611186722254877,
+        "Removed Features": [
+            "is_Loc",
+            "token",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.6607307618153304,
+        "Removed Features": [
+            "is_Org",
+            "token",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.6654297877072112,
+        "Removed Features": [
+            "token",
+            "is_Per",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.5664042358979796,
+        "Removed Features": [
+            "is_Loc",
+            "prev_word",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.5684376274414646,
+        "Removed Features": [
+            "prev_word",
+            "is_Org",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.5691918241627499,
+        "Removed Features": [
+            "prev_word",
+            "token",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.36958401235631005,
+        "Removed Features": [
+            "prev_word",
+            "token",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.7364567421447115,
+        "Removed Features": [
+            "pos",
+            "is_Loc",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7345202028042764,
+        "Removed Features": [
+            "pos",
+            "is_Org",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7400904969506994,
+        "Removed Features": [
+            "pos",
+            "token",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.6193929966943204,
+        "Removed Features": [
+            "pos",
+            "token",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.5355181531016497,
+        "Removed Features": [
+            "pos",
+            "prev_word",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.7291214447309419,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Loc",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7361492123943856,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Org",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7336480498573211,
+        "Removed Features": [
+            "is_capitalized",
+            "token",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.6047038721262918,
+        "Removed Features": [
+            "is_capitalized",
+            "token",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.5376070960570981,
+        "Removed Features": [
+            "is_capitalized",
+            "prev_word",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.6587374022962732,
+        "Removed Features": [
+            "is_capitalized",
+            "pos",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.7591383925145272,
+        "Removed Features": [
+            "is_Loc",
+            "token",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7607484503355711,
+        "Removed Features": [
+            "is_Org",
+            "token",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7604165020482068,
+        "Removed Features": [
+            "chunk_tag",
+            "token",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.6658098615235879,
+        "Removed Features": [
+            "token",
+            "chunk_tag",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.5230713004229083,
+        "Removed Features": [
+            "prev_word",
+            "token",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7384393096126638,
+        "Removed Features": [
+            "pos",
+            "token",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7345300199679945,
+        "Removed Features": [
+            "is_capitalized",
+            "token",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per"
+        ],
+        "F1 Macro Score": 0.8683730322212514,
+        "Removed Features": [
+            "is_Loc",
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8652386445998292,
+        "Removed Features": [
+            "is_Loc",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8642531675689482,
+        "Removed Features": [
+            "is_Org",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8351682753556751,
+        "Removed Features": [
+            "is_Loc",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.83361422750185,
+        "Removed Features": [
+            "is_Org",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8338988492941553,
+        "Removed Features": [
+            "is_Per",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8045037940617776,
+        "Removed Features": [
+            "is_Loc",
+            "prev_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8034783747882678,
+        "Removed Features": [
+            "prev_word",
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8022541833550455,
+        "Removed Features": [
+            "prev_word",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7604070107568333,
+        "Removed Features": [
+            "prev_word",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8642512577140016,
+        "Removed Features": [
+            "pos",
+            "is_Loc"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8662735401011825,
+        "Removed Features": [
+            "pos",
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8644101782944569,
+        "Removed Features": [
+            "pos",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8336636519358672,
+        "Removed Features": [
+            "pos",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8057611603666316,
+        "Removed Features": [
+            "pos",
+            "prev_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8622107295950001,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Loc"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8610088628913386,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8590028242192569,
+        "Removed Features": [
+            "is_capitalized",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.832079594688021,
+        "Removed Features": [
+            "is_capitalized",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8041571380936321,
+        "Removed Features": [
+            "is_capitalized",
+            "prev_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8512241698916831,
+        "Removed Features": [
+            "is_capitalized",
+            "pos"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8662861274499872,
+        "Removed Features": [
+            "is_Loc",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8659527864082804,
+        "Removed Features": [
+            "is_Org",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8650410919249523,
+        "Removed Features": [
+            "chunk_tag",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.83595813631243,
+        "Removed Features": [
+            "chunk_tag",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7873165145199157,
+        "Removed Features": [
+            "prev_word",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8651503016976583,
+        "Removed Features": [
+            "pos",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8594763709807812,
+        "Removed Features": [
+            "is_capitalized",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.7644733833599043,
+        "Removed Features": [
+            "is_Loc",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7673827782032152,
+        "Removed Features": [
+            "is_Org",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7668270096585732,
+        "Removed Features": [
+            "token",
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.6691984080830551,
+        "Removed Features": [
+            "token",
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.5790196950404767,
+        "Removed Features": [
+            "prev_word",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7423552352541544,
+        "Removed Features": [
+            "pos",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7369536581149847,
+        "Removed Features": [
+            "is_capitalized",
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.765359860061287,
+        "Removed Features": [
+            "token",
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org"
+        ],
+        "F1 Macro Score": 0.8681167512894525,
+        "Removed Features": [
+            "is_Loc"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8676288555034575,
+        "Removed Features": [
+            "is_Org"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8653836202243537,
+        "Removed Features": [
+            "is_Per"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8371032314522105,
+        "Removed Features": [
+            "next_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8034422608327928,
+        "Removed Features": [
+            "prev_word"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.86491545616514,
+        "Removed Features": [
+            "pos"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8599134021206931,
+        "Removed Features": [
+            "is_capitalized"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8662279410666872,
+        "Removed Features": [
+            "chunk_tag"
+        ]
+    },
+    {
+        "Features": [
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.7716669897531605,
+        "Removed Features": [
+            "token"
+        ]
+    },
+    {
+        "Features": [
+            "token",
+            "chunk_tag",
+            "is_capitalized",
+            "pos",
+            "prev_word",
+            "next_word",
+            "is_Per",
+            "is_Org",
+            "is_Loc"
+        ],
+        "F1 Macro Score": 0.8667008226219104,
+        "Removed Features": []
+    }
+]
